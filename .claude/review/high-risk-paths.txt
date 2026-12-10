@@ -1,0 +1,30 @@
+# Changed files matching any line here make the PR high risk, with no model call.
+# Patterns use Python fnmatch: * also matches across folders.
+# Shared default first, then this repo's own paths.
+
+# Shared default (same in every repo)
+.github/*
+.claude/*
+REVIEW.md
+CLAUDE.md
+.env*
+*/.env*
+*.env
+vercel.json
+
+# reader-fact-checker
+api/_lib/guard.ts
+api/_lib/meter.ts
+api/meter.ts
+api/_lib/clientMeter.ts
+src/lib/clientMeter.ts
+api/_lib/adapters/*
+api/_lib/providers.ts
+api/_lib/library.ts
+api/library.ts
+shared/library/readwise.ts
+src/lib/readwiseHighlights.ts
+src/components/ReadwiseConnect.tsx
+mobile/src/storage.ts
+mobile/src/settings.ts
+mobile/src/ui/SignInScreen.tsx
